@@ -28,7 +28,7 @@ class CRM_ManageLetterheads_Hook_BuildForm_AddLetterheadDropdownTest extends Bas
 
     $this->assertCount(2, $letterheadOptions);
     $this->assertEquals('Email Letterhead', $letterheadOptions[0]->title);
-    $this->assertStringContainsString('Generic Letterhead', $letterheadOptions[1]->title);
+    $this->assertEquals('Generic Letterhead', $letterheadOptions[1]->title);
   }
 
   /**
@@ -66,7 +66,7 @@ class CRM_ManageLetterheads_Hook_BuildForm_AddLetterheadDropdownTest extends Bas
 
     $this->assertCount(2, $letterheadOptions);
     $this->assertEquals('PDF Letterhead', $letterheadOptions[0]->title);
-    $this->assertStringContainsString('Generic Letterhead', $letterheadOptions[1]->title);
+    $this->assertEquals('Generic Letterhead', $letterheadOptions[1]->title);
   }
 
   /**
